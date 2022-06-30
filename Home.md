@@ -1,4 +1,4 @@
-## The frontpage:
+## The table frontpage:
 ![crud_0](https://user-images.githubusercontent.com/98287573/176571112-063f1074-c073-4e82-8104-8e38cbf5cece.jpeg)
 
 
@@ -6,16 +6,18 @@
 ![curd_1](https://user-images.githubusercontent.com/98287573/176572006-3d5c84c9-a79b-4c41-af1d-98a59dad69ef.jpeg)
 ![curd_2](https://user-images.githubusercontent.com/98287573/176572008-07b02246-3132-4b48-b5db-59a595bc70b1.jpeg)
 
-### The edit option
+### The total amount of accounts and the edit option
 ![curd_3](https://user-images.githubusercontent.com/98287573/176573571-4e3273fc-a8de-410e-ba0b-c4f593b9e9c3.jpeg)
 ![curd_6](https://user-images.githubusercontent.com/98287573/176573643-79e02f51-3eb8-4de0-9565-750d78ad6eb2.jpeg)
 
 
-### The total amount of accounts and the database connection
-![curd_3](https://user-images.githubusercontent.com/98287573/176572009-a2262304-ba7e-4432-88ba-a063ff9715f9.jpeg)
+### The database connection with automatic user update
 ![curd_5](https://user-images.githubusercontent.com/98287573/176573233-6a63dacd-f573-4897-bd2a-c65fb98948d8.jpeg)
 
-### 
+### the option to delete with automatic database deletion
+![curd_6](https://user-images.githubusercontent.com/98287573/176573992-91d049a2-f954-4219-b420-06eaaaee47a5.jpeg)
+![curd_7](https://user-images.githubusercontent.com/98287573/176573993-86f7fbc6-06d3-4217-b61a-6eaacf38c41d.jpeg)
+![curd_8](https://user-images.githubusercontent.com/98287573/176573995-e14e2af2-7239-4135-abc3-4f1a35a15b37.jpeg)
 
 
 
