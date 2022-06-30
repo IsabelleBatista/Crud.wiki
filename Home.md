@@ -9,7 +9,8 @@
 
 ### Edit option
 ![curd_3](https://user-images.githubusercontent.com/98287573/176573571-4e3273fc-a8de-410e-ba0b-c4f593b9e9c3.jpeg)
-![curd_6](https://user-images.githubusercontent.com/98287573/176573643-79e02f51-3eb8-4de0-9565-750d78ad6eb2.jpeg)
+![curd_4](https://user-images.githubusercontent.com/98287573/176574442-aa64daeb-27e8-4b63-b722-a68774d5f4d3.jpeg)
+
 
 ### Database connection with automatic user update
 ![curd_5](https://user-images.githubusercontent.com/98287573/176573233-6a63dacd-f573-4897-bd2a-c65fb98948d8.jpeg)
