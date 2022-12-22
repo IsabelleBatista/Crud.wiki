@@ -11,10 +11,6 @@
 ![curd_3](https://user-images.githubusercontent.com/98287573/176573571-4e3273fc-a8de-410e-ba0b-c4f593b9e9c3.jpeg)
 ![curd_4](https://user-images.githubusercontent.com/98287573/176574442-aa64daeb-27e8-4b63-b722-a68774d5f4d3.jpeg)
 
-
-### Database connection with automatic user update
-![curd_5](https://user-images.githubusercontent.com/98287573/176573233-6a63dacd-f573-4897-bd2a-c65fb98948d8.jpeg)
-
 ### The option to delete with automatic database deletion
 ![curd_6](https://user-images.githubusercontent.com/98287573/176573992-91d049a2-f954-4219-b420-06eaaaee47a5.jpeg)
 ![curd_7](https://user-images.githubusercontent.com/98287573/176573993-86f7fbc6-06d3-4217-b61a-6eaacf38c41d.jpeg)
