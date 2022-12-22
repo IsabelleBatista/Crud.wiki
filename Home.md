@@ -14,8 +14,3 @@
 ### The option to delete with automatic database deletion
 ![curd_6](https://user-images.githubusercontent.com/98287573/176573992-91d049a2-f954-4219-b420-06eaaaee47a5.jpeg)
 ![curd_7](https://user-images.githubusercontent.com/98287573/176573993-86f7fbc6-06d3-4217-b61a-6eaacf38c41d.jpeg)
-![curd_8](https://user-images.githubusercontent.com/98287573/176573995-e14e2af2-7239-4135-abc3-4f1a35a15b37.jpeg)
-
-
-
-
